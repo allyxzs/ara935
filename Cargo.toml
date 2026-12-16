@@ -1,0 +1,18 @@
+[package]
+name = "ara935"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 935 Mercados de Agentes — pregão simulado de serviços entre agentes: catálogo fictício, reputação, escrow simulado e cotações, sem rede e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara935"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara935"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
