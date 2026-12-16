@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testar:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Versões
+        run: |
+          rustc --version
+          cargo --version
+      - name: Testes
+        run: cargo test
+      - name: Compilar release e conferir o pregão byte a byte
+        run: |
+          cargo build --release
+          chmod +x bin/ara935
+          ./bin/ara935 demo
+          ./bin/ara935 mercado exemplo/mercado.json
+          ./bin/ara935 cotacoes exemplo/mercado.json
+          ./bin/ara935 grafico /tmp/grafico-935.svg
+          diff assets/grafico.svg /tmp/grafico-935.svg
