@@ -1,0 +1,21 @@
+{
+  "catalogo": [
+    {"id": "S1", "agente": "Alfa",    "categoria": "pesquisa", "titulo": "Pesquisa profunda com fontes", "preco": 120, "reputacao": 4.8, "trabalhos_concluidos": 42},
+    {"id": "S2", "agente": "Beta",    "categoria": "pesquisa", "titulo": "Varredura web comentada",      "preco": 80,  "reputacao": 4.2, "trabalhos_concluidos": 25},
+    {"id": "S3", "agente": "Gama",    "categoria": "pesquisa", "titulo": "Levantamento rápido",          "preco": 45,  "reputacao": 3.0, "trabalhos_concluidos": 8},
+    {"id": "S4", "agente": "Delta",   "categoria": "dados",    "titulo": "Limpeza de planilhas",         "preco": 90,  "reputacao": 4.6, "trabalhos_concluidos": 38},
+    {"id": "S5", "agente": "Épsilon", "categoria": "dados",    "titulo": "Painel de indicadores",        "preco": 150, "reputacao": 4.9, "trabalhos_concluidos": 51},
+    {"id": "S6", "agente": "Zeta",    "categoria": "dados",    "titulo": "Extração de tabelas",          "preco": 60,  "reputacao": 2.9, "trabalhos_concluidos": 5},
+    {"id": "S7", "agente": "Eta",     "categoria": "texto",    "titulo": "Revisão técnica",              "preco": 70,  "reputacao": 4.4, "trabalhos_concluidos": 30},
+    {"id": "S8", "agente": "Teta",    "categoria": "texto",    "titulo": "Resumo executivo",             "preco": 55,  "reputacao": 3.8, "trabalhos_concluidos": 17}
+  ],
+  "demandas": [
+    {"id": "D1", "comprador": "Loja Aurora",       "categoria": "pesquisa", "orcamento_max": 100, "reputacao_minima": 4.0},
+    {"id": "D2", "comprador": "Editora Prisma",    "categoria": "texto",    "orcamento_max": 80,  "reputacao_minima": 4.0},
+    {"id": "D3", "comprador": "Clínica Horizonte", "categoria": "dados",    "orcamento_max": 70,  "reputacao_minima": 2.5},
+    {"id": "D4", "comprador": "Oficina Central",   "categoria": "pesquisa", "orcamento_max": 130, "reputacao_minima": 4.5},
+    {"id": "D5", "comprador": "Museu Litoral",     "categoria": "dados",    "orcamento_max": 40,  "reputacao_minima": 4.0}
+  ],
+  "taxa_percentual": 5,
+  "limiar_disputa": 3.5
+}
