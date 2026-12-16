@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="436" viewBox="0 0 860 436">
+<rect width="100%" height="100%" fill="#20312a"/>
+<rect x="10" y="10" width="840" height="416" fill="none" stroke="#7a5a34" stroke-width="6"/>
+<text x="430" y="48" text-anchor="middle" font-family="Georgia,serif" font-size="26" fill="#f2ead8">ARA 935 · Cotações do pregão simulado</text>
+<text x="430" y="76" text-anchor="middle" font-family="Georgia,serif" font-size="15" fill="#cdbf9f">preço médio por categoria — catálogo (giz) × fechado (latão) · créditos fictícios</text>
+<text x="160" y="132" text-anchor="end" font-family="Georgia,serif" font-size="19" fill="#f2ead8">pesquisa</text>
+<rect x="170" y="110" width="457.3" height="22" fill="#e8e2cf"/>
+<text x="635.3" y="127" font-family="Georgia,serif" font-size="15" fill="#f2ead8">81,67 cf</text>
+<rect x="170" y="140" width="560.0" height="22" fill="#c9973f"/>
+<text x="738.0" y="157" font-family="Georgia,serif" font-size="15" fill="#e9cf8f">100,00 cf (+22,45%)</text>
+<text x="160" y="224" text-anchor="end" font-family="Georgia,serif" font-size="19" fill="#f2ead8">dados</text>
+<rect x="170" y="202" width="560.0" height="22" fill="#e8e2cf"/>
+<text x="738.0" y="219" font-family="Georgia,serif" font-size="15" fill="#f2ead8">100,00 cf</text>
+<rect x="170" y="232" width="336.0" height="22" fill="#c9973f"/>
+<text x="514.0" y="249" font-family="Georgia,serif" font-size="15" fill="#e9cf8f">60,00 cf (-40,00%)</text>
+<text x="160" y="316" text-anchor="end" font-family="Georgia,serif" font-size="19" fill="#f2ead8">texto</text>
+<rect x="170" y="294" width="350.0" height="22" fill="#e8e2cf"/>
+<text x="528.0" y="311" font-family="Georgia,serif" font-size="15" fill="#f2ead8">62,50 cf</text>
+<rect x="170" y="324" width="392.0" height="22" fill="#c9973f"/>
+<text x="570.0" y="341" font-family="Georgia,serif" font-size="15" fill="#e9cf8f">70,00 cf (+12,00%)</text>
+<text x="430" y="414" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#cdbf9f">simulação / modelo de brinquedo — nenhum dinheiro real</text>
+</svg>

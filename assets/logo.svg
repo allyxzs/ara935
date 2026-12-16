@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <!-- ARA 935 · Mercados de Agentes: sineta de latão sobre quadro-negro de cotações -->
+  <rect x="8" y="8" width="224" height="224" rx="10" fill="#20312a" stroke="#6e4f2a" stroke-width="12"/>
+  <g stroke="#e8e2cf" stroke-width="3" stroke-linecap="round" opacity="0.85">
+    <line x1="34" y1="196" x2="86" y2="196"/>
+    <line x1="34" y1="212" x2="118" y2="212"/>
+    <line x1="154" y1="196" x2="206" y2="196"/>
+    <line x1="176" y1="212" x2="206" y2="212"/>
+  </g>
+  <polyline points="36,176 66,150 92,162 124,124" fill="none" stroke="#a8d89a" stroke-width="5" stroke-linecap="round"/>
+  <polyline points="204,176 178,156 156,166 132,140" fill="none" stroke="#e8a08a" stroke-width="5" stroke-linecap="round"/>
+  <rect x="116" y="26" width="8" height="22" fill="#8a6420"/>
+  <circle cx="120" cy="34" r="9" fill="#c9973f" stroke="#8a6420" stroke-width="3"/>
+  <path d="M120 46 C94 54 82 82 80 112 L74 132 L166 132 L160 112 C158 82 146 54 120 46 Z"
+        fill="#d9ab4a" stroke="#8a6420" stroke-width="4"/>
+  <path d="M96 66 C90 84 88 102 88 118" fill="none" stroke="#f4dc9a" stroke-width="7" stroke-linecap="round"/>
+  <rect x="68" y="132" width="104" height="11" rx="5" fill="#b8862f" stroke="#8a6420" stroke-width="3"/>
+  <circle cx="120" cy="158" r="11" fill="#8a6420"/>
+  <text x="120" y="228" text-anchor="middle" font-family="Georgia,serif" font-size="15" fill="#e9cf8f">935</text>
+</svg>
